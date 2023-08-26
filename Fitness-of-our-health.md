@@ -1,0 +1,1 @@
+Welcome to the Health-is-wealth wiki!yes regular we should care our health because one thing who our body is fine everytime so we should fine of our health. Today is achivement success of our life. We should get up early morning. We should do regular exercise every morning.
